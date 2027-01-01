@@ -1,0 +1,136 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Neon Noir Embroidered Shirt",
+      "cat": "Shirts",
+      "price": 32,
+      "edition": 150,
+      "sold": 2,
+      "hue": 75
+    },
+    {
+      "id": 2,
+      "name": "Last Reel Graphic Tee",
+      "cat": "T-Shirts",
+      "price": 1799,
+      "edition": 300,
+      "sold": 0,
+      "hue": 20
+    },
+    {
+      "id": 3,
+      "name": "Midnight Heist Hoodie",
+      "cat": "Hoodies",
+      "price": 4299,
+      "edition": 120,
+      "sold": 0,
+      "hue": 200
+    },
+    {
+      "id": 4,
+      "name": "Dune Runner High-Tops",
+      "cat": "Shoes",
+      "price": 6999,
+      "edition": 80,
+      "sold": 0,
+      "hue": 280
+    },
+    {
+      "id": 5,
+      "name": "Cargo Syndicate Trousers",
+      "cat": "Trousers",
+      "price": 3999,
+      "edition": 100,
+      "sold": 0,
+      "hue": 150
+    },
+    {
+      "id": 6,
+      "name": "Space Odyssey Poster 24x36",
+      "cat": "Posters",
+      "price": 999,
+      "edition": 500,
+      "sold": 0,
+      "hue": 330
+    },
+    {
+      "id": 7,
+      "name": "Retro Western Printed Shirt",
+      "cat": "Shirts",
+      "price": 3199,
+      "edition": 140,
+      "sold": 0,
+      "hue": 45
+    },
+    {
+      "id": 8,
+      "name": "Cult Classic Oversized Tee",
+      "cat": "T-Shirts",
+      "price": 1999,
+      "edition": 250,
+      "sold": 0,
+      "hue": 10
+    },
+    {
+      "id": 9,
+      "name": "Director's Cut Zip Hoodie",
+      "cat": "Hoodies",
+      "price": 4799,
+      "edition": 90,
+      "sold": 0,
+      "hue": 230
+    },
+    {
+      "id": 10,
+      "name": "Chase Scene Sneakers",
+      "cat": "Shoes",
+      "price": 7499,
+      "edition": 60,
+      "sold": 0,
+      "hue": 100
+    },
+    {
+      "id": 11,
+      "name": "Gangster Pinstripe Pants",
+      "cat": "Trousers",
+      "price": 4199,
+      "edition": 110,
+      "sold": 0,
+      "hue": 180
+    },
+    {
+      "id": 12,
+      "name": "Sci-Fi Grid Poster 18x24",
+      "cat": "Posters",
+      "price": 799,
+      "edition": 400,
+      "sold": 0,
+      "hue": 300
+    }
+  ],
+  "orders": [
+    {
+      "id": "RC1001",
+      "name": "saffan",
+      "email": "momadseliya@gmail.com",
+      "address": "avadh",
+      "pay": "UPI",
+      "utr": "CICAGISY1RGNVG",
+      "payStatus": "Refunded",
+      "total": 6,
+      "items": 2,
+      "status": "Cancelled",
+      "lines": [
+        {
+          "id": 1,
+          "name": "Neon Noir Embroidered Shirt",
+          "sz": "XL",
+          "q": 2,
+          "price": 3
+        }
+      ],
+      "date": "2026-12-18T16:27:24.828Z"
+    }
+  ]
+}
