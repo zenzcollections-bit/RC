@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="12" r="1" fill="#8b897d" opacity=".14"/>
+      <circle cx="55" cy="24" r="1" fill="#8b897d" opacity=".10"/>
+      <circle cx="28" cy="67" r="1" fill="#8b897d" opacity=".12"/>
+      <circle cx="78" cy="83" r="1" fill="#8b897d" opacity=".13"/>
+    </pattern>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c6ff00" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#c6ff00" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0h1600v1000H0z" fill="url(#grain)"/>
+  <path d="M1160 0h440v1000h-70z" fill="url(#beam)"/>
+  <g fill="none" stroke="#7b796f" stroke-opacity=".10">
+    <path d="M-100 770 650 20M40 1000 1040 0M720 1000 1600 120"/>
+    <circle cx="1320" cy="220" r="130"/><circle cx="1320" cy="220" r="190"/>
+    <path d="M0 900h1600M0 920h1600"/>
+  </g>
+</svg>
